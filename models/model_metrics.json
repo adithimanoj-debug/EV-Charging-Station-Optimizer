@@ -1,0 +1,40 @@
+{
+    "accuracy": 0.6266666666666667,
+    "precision": 0.5622489959839357,
+    "recall": 0.5490196078431373,
+    "f1_score": 0.5555555555555556,
+    "roc_auc": 0.6883660130718955,
+    "confusion_matrix": [
+        [
+            236,
+            109
+        ],
+        [
+            115,
+            140
+        ]
+    ],
+    "dataset_records": 3000,
+    "training_records": 2400,
+    "testing_records": 600,
+    "features": [
+        "duration_hours",
+        "charger_age_years",
+        "temperature_c",
+        "daily_sessions",
+        "maintenance_days_ago",
+        "electricity_price",
+        "rated_power_kw",
+        "energy_kwh",
+        "utilization_rate",
+        "peak_hour",
+        "station_id_ST001",
+        "station_id_ST002",
+        "station_id_ST003",
+        "station_id_ST004",
+        "station_id_ST005",
+        "charger_type_AC",
+        "charger_type_DC Fast",
+        "charger_type_Ultra Fast"
+    ]
+}
